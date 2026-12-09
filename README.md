@@ -41,7 +41,7 @@ I would do the same if this was a transparent Newcomb's problem, with both boxes
 Now we have an analogy to real daily routines, where you remember what happened yesterday.
 
 In [the timeless decision theory paper](https://intelligence.org/files/TDT.pdf), Yudkowsky motivated the plausbility of Newcomb's problem with the possibility of brain uploading.
-[It has been argued](https://www.lesswrong.com/posts/puutBJLWbg2sXpFbu/newcomblike-problems-are-the-norm that Newcomb's problem comes up in real life because other people can infer how we make decisions.
+[It has been argued](https://www.lesswrong.com/posts/puutBJLWbg2sXpFbu/newcomblike-problems-are-the-norm) that Newcomb's problem comes up in real life because other people can infer how we make decisions.
 This is true on some high symbolic level, but it's not like brain uploading, where the upload behaves like me because of structural identity, neuron by neuron.
 
 My only structural replicas are my past and future selves.
